@@ -1,0 +1,68 @@
+{
+  "model_info": {
+    "architecture": "Advanced Transformer (GPT-style)",
+    "parameters": 3179559,
+    "model_size_mb": 12.25405502319336
+  },
+  "speed_performance": {
+    "10": {
+      "avg_time_ms": 58.14932823181152,
+      "std_time_ms": 4.136479639924982,
+      "min_time_ms": 51.775455474853516,
+      "max_time_ms": 68.81904602050781,
+      "tokens_per_second": 171.97103223850038
+    },
+    "25": {
+      "avg_time_ms": 69.8365330696106,
+      "std_time_ms": 5.5756613200919505,
+      "min_time_ms": 63.31753730773926,
+      "max_time_ms": 111.39440536499023,
+      "tokens_per_second": 357.9788242792763
+    },
+    "50": {
+      "avg_time_ms": 90.89355230331421,
+      "std_time_ms": 7.010654587301571,
+      "min_time_ms": 66.3764476776123,
+      "max_time_ms": 118.43132972717285,
+      "tokens_per_second": 550.0940246360783
+    },
+    "100": {
+      "avg_time_ms": 151.12362623214722,
+      "std_time_ms": 36.23464911116021,
+      "min_time_ms": 135.2677345275879,
+      "max_time_ms": 486.2692356109619,
+      "tokens_per_second": 661.7099026355144
+    },
+    "128": {
+      "avg_time_ms": 185.30730724334717,
+      "std_time_ms": 23.041864480812485,
+      "min_time_ms": 163.3610725402832,
+      "max_time_ms": 299.0138530731201,
+      "tokens_per_second": 690.7444822556796
+    }
+  },
+  "generation_quality": {
+    "avg_token_confidence": 0.499,
+    "avg_coherence": 0.2401879803032536,
+    "avg_diversity": 0.2401879803032536,
+    "avg_length": 24.95
+  },
+  "memory_usage": {
+    "total_parameters": 3179559,
+    "trainable_parameters": 3179559,
+    "model_size_mb": 12.25405502319336,
+    "parameter_size_mb": 12.12905502319336,
+    "buffer_size_mb": 0.125
+  },
+  "attention_patterns": {
+    "attention_output_shape": [
+      1,
+      28,
+      256
+    ],
+    "attention_range": [
+      -0.1880084127187729,
+      0.13991893827915192
+    ]
+  }
+}
